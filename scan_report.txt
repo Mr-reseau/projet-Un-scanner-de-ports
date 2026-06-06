@@ -1,0 +1,10 @@
+Scan de ports pour 127.0.0.1
+Adresse IP résolue : 127.0.0.1
+Date : 2026-06-06 02:22:18
+Plage : 1-200
+Timeout : 0.3s
+
+Ports ouverts:
+Port  Service       Bannière
+----- ------------ ----------------------------------------
+  135  msrpc        
